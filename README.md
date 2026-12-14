@@ -1,35 +1,62 @@
 <h1 align="center">turkfork</h1>
 
 <p align="center">
-  <em>building stupid things that somehow work</em>
+  CEO of <a href="https://blacklink.net"><b>Blacklink</b></a> · building focused software for schools and the OS underneath it
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Blacklink-CEO-ffb020?style=flat-square" alt="Blacklink CEO">
   <img src="https://img.shields.io/badge/os-linux-black?style=flat-square&logo=linux&logoColor=white" alt="linux">
-  <img src="https://img.shields.io/badge/editor-VS%20Code-black?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code">
+  <img src="https://img.shields.io/badge/daily-Mac%20mini%20M4-black?style=flat-square&logo=apple&logoColor=white" alt="Mac mini M4">
   <img src="https://img.shields.io/badge/status-building-ffb020?style=flat-square" alt="status: building">
 </p>
 
 ```console
 turkfork@github:~$ whoami
-developer. random tools, web things, and experiments that start as jokes
-and end up slightly too real.
+CEO at Blacklink. Software that fits the school day: one login, no ads.
 ```
 
-## // about
+## // at blacklink
 
-I like clean terminal-style UIs, low-friction design, and systems that feel
-like they shouldn't exist but do anyway.
+[Blacklink](https://blacklink.net) makes classroom software with one account across every tool, no ads inside products, and a design built around FERPA and COPPA. I run the company and build a lot of it myself.
 
-## // projects
+### Classroom tools
 
-| Project | What it is | Status |
-| --- | --- | --- |
-| **Blacklink BellRinger** | School bell scheduling system | Live |
-| **TuxPlay** | AirPlay client for Linux | WIP |
-| **AudioClean** | TUI for cleaning audio metadata | Built |
+| Product | What it does |
+| --- | --- |
+| **BellRinger** | Bell scheduling built around the real rhythm of a school day |
+| **Keys** | Privacy-focused learn-to-type app for K-12 |
+| **Stickies** | Fast notes for exit tickets and brainstorming |
+| **Recall** | Studying: review, retain, master |
+| **Homework** | Assignment tracker with a calendar and focus timer |
+| **Trust** | 421 websites rated 0-100, with ready-made citations |
+| **Blocks** | Shared library of worksheets and lesson plans for teachers |
+| **Campus** | Browser-based HTML editor with live preview |
+| **Bookworm** | Phonics, fluency and comprehension for K-8 |
+| **Alba** | Free Spanish and French lessons |
+| **Courses** | Where teaching comes together (2027) |
 
-...plus a few things I probably forgot exist.
+### AI
+
+**Aero**, built on **Luma**, Blacklink's AI brand for education. It helps students learn, write and build, and gives teachers time back.
+
+### Platform and OS
+
+- **Ara Linux**: our desktop OS and DE
+- **Blacklink Web**: our browser, on the Gala engine
+- **NOVA**: the design system behind every Blacklink product
+- **MCP Connect**: our MCP server service
+
+## // side projects
+
+- **TuxPlay**: AirPlay client for Linux (WIP)
+- **AudioClean**: TUI for cleaning audio metadata
+
+## // setup
+
+- **Daily driver:** Mac mini (M4)
+- **Editor:** VS Code
+- **Also:** Linux, always
 
 ## // stack
 
@@ -51,6 +78,7 @@ bugs: included by design
 
 ## // contact
 
+[blacklink.net](https://blacklink.net) ·
 [GitHub @turkfork](https://github.com/turkfork) ·
 [X @turkfork_](https://x.com/turkfork_) ·
 Discord `turkfork` ·
